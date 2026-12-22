@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"uncaptcha-auth-label-not": "میں روبوٹ کائنی آں۔",
+	"uncaptcha-auth-label-am": "میں روبوٹ آں۔",
+	"uncaptcha-auth-failed": "خرابی: تساں روبوٹ او۔",
+	"uncaptcha-desc": "کھاتہ بݨاوݨ ویلے شناخت کریندا ہے جو ورتن آلے روبوٹ ہن یا کائنی"
+}
